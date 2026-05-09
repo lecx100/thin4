@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="thi.css">
+<title>Quiz CSDL 20 Câu</title>
+
+</head>
+<body>
+
+<div class="top">
+QUIZ CSDL - 20 CÂU
+</div>
+<div id="timer">⏰ 10:00</div>
+
+<div id="timeup">
+
+<img src="./image/hethoi.png">
+
+<h1>⛔ BẠN ĐÃ HẾT GIỜ LÀM BÀI ⛔</h1>
+
+<p>Vui lòng nộp bài đúng thời gian quy định</p>
+
+</div>
+
+<div class="wrap">
+
+<form>
+
+<div class="q">
+<h3>Câu 1: Mô hình trong là?</h3>
+<label class="opt"><input type="radio" name="q1" value="A"> A. Mô hình biểu diễn CSDL trừu tượng ở mức quan niệm</label>
+<label class="opt"><input type="radio" name="q1" value="B"> B. Mô hình lưu trữ vật lý dữ liệu</label>
+<label class="opt"><input type="radio" name="q1" value="C"> C. Là một trong các mô hình biểu diễn CSDL dưới dạng lưu trữ vật lý</label>
+<label class="opt"><input type="radio" name="q1" value="D"> D. Có nhiều cách biểu diễn CSDL dưới dạng lưu trữ vật lý</label>
+</div>
+
+<div class="q">
+<h3>Câu 2: Trường khóa chính là trường:</h3>
+<label class="opt"><input type="radio" name="q2" value="A"> A. Unique Key</label>
+<label class="opt"><input type="radio" name="q2" value="B"> B. First Key</label>
+<label class="opt"><input type="radio" name="q2" value="C"> C. Single Key</label>
+<label class="opt"><input type="radio" name="q2" value="D"> D. Primary Key</label>
+</div>
+
+<div class="q">
+<h3>Câu 3: Thứ tự đúng trong câu lệnh SELECT là?</h3>
+<label class="opt"><input type="radio" name="q3" value="A"> A. SELECT, FROM, GROUP BY HAVING, WHERE, ORDER BY</label>
+<label class="opt"><input type="radio" name="q3" value="B"> B. SELECT, FROM, WHERE, GROUP BY HAVING, ORDER BY</label>
+<label class="opt"><input type="radio" name="q3" value="C"> C. SELECT, FROM, GROUP BY HAVING, ORDER BY</label>
+<label class="opt"><input type="radio" name="q3" value="D"> D. SELECT, FROM, GROUP BY HAVING, ORDER BY BY</label>
+</div>
+
+<div class="q">
+<h3>Câu 4: Phụ thuộc nào sau đây là phụ thuộc đầy đủ?</h3>
+<label class="opt"><input type="radio" name="q4" value="A"> A. (Số thứ tự, mã lớp) => Họ tên sinh viên</label>
+<label class="opt"><input type="radio" name="q4" value="B"> B. (Mã báo, mã khách hàng) => Giá báo</label>
+<label class="opt"><input type="radio" name="q4" value="C"> C. (Số chứng minh thư, mã nhân viên) => Quá trình công tác</label>
+<label class="opt"><input type="radio" name="q4" value="D"> D. (Số hóa đơn, mã khách hàng) => Họ tên khách hàng</label>
+</div>
+
+<div class="q">
+<h3>Câu 5: Trong các ưu điểm dưới đây, ưu điểm nào không phải của các hệ CSDL phân tán?</h3>
+<label class="opt"><input type="radio" name="q5" value="A"> A. Dữ liệu có tính sẵn sàng</label>
+<label class="opt"><input type="radio" name="q5" value="B"> B. Việc thiết kế CSDL đơn giản, chi phí thấp hơn</label>
+<label class="opt"><input type="radio" name="q5" value="C"> C. Dữ liệu được chia sẻ trên mạng nhưng vẫn cho phép quản trị dữ liệu địa phương</label>
+<label class="opt"><input type="radio" name="q5" value="D"> D. Dữ liệu có tính tin cậy cao</label>
+</div>
+
+<div class="q">
+<h3>Câu 6: Đặc trưng của một mô hình dữ liệu là?</h3>
+<label class="opt"><input type="radio" name="q6" value="A"> A. Người sử dụng có quyền truy nhập mọi lúc, mọi nơi</label>
+<label class="opt"><input type="radio" name="q6" value="B"> B. Mô hình dữ liệu đơn giản</label>
+<label class="opt"><input type="radio" name="q6" value="C"> C. Biểu diễn dữ liệu đơn giản và không cấu trúc</label>
+<label class="opt"><input type="radio" name="q6" value="D"> D. Tính ổn định, tính đơn giản, cần phải kiểm tra dư thừa, đối xứng và có cơ sở lý thuyết vững chắc</label>
+</div>
+
+<div class="q">
+<h3>Câu 7: Trong quá trình cập nhật dữ liệu, được hệ quản trị CSDL kiểm soát để đảm bảo tính chất nào?</h3>
+<label class="opt"><input type="radio" name="q7" value="A"> A. Tính độc lập</label>
+<label class="opt"><input type="radio" name="q7" value="B"> B. Tính chất ràng buộc toàn vẹn</label>
+<label class="opt"><input type="radio" name="q7" value="C"> C. Tính nhất quán</label>
+<label class="opt"><input type="radio" name="q7" value="D"> D. Tính bảo mật</label>
+</div>
+
+<div class="q">
+<h3>Câu 8: Liên kết giữa các bảng được dựa trên:</h3>
+<label class="opt"><input type="radio" name="q8" value="A"> A. Ý định ghép các bảng thành một bảng có nhiều thuộc tính hơn</label>
+<label class="opt"><input type="radio" name="q8" value="B"> B. Ý định của người quản trị hệ CSDL</label>
+<label class="opt"><input type="radio" name="q8" value="C"> C. Thuộc tính khóa</label>
+<label class="opt"><input type="radio" name="q8" value="D"> D. Các thuộc tính trùng tên nhau giữa các bảng</label>
+</div>
+<div class="q">
+<h3>Câu 9: Mô hình ngoài là?</h3>
+<label class="opt"><input type="radio" name="q9" value="A"> A. Nội dung thông tin của toàn bộ CSDL</label>
+<label class="opt"><input type="radio" name="q9" value="B"> B. Nội dung thông tin của toàn bộ CSDL dưới cách nhìn của người sử dụng</label>
+<label class="opt"><input type="radio" name="q9" value="C"> C. Nội dung thông tin của một phần CSDL</label>
+<label class="opt"><input type="radio" name="q9" value="D"> D. Nội dung thông tin của một phần dữ liệu dưới cách nhìn của người sử dụng</label>
+</div>
+
+<div class="q">
+<h3>Câu 10: Đặc trưng cấu trúc của mô hình mạng là?</h3>
+<label class="opt"><input type="radio" name="q10" value="A"> A. Chứa các liên kết một - một, một - nhiều và nhiều - nhiều</label>
+<label class="opt"><input type="radio" name="q10" value="B"> B. Chứa các liên kết một - một và một - nhiều</label>
+<label class="opt"><input type="radio" name="q10" value="C"> C. Chứa các liên kết nhiều - một và một - nhiều</label>
+<label class="opt"><input type="radio" name="q10" value="D"> D. Chứa các liên kết một - một, nhiều - nhiều</label>
+</div>
+
+<div class="q">
+<h3>Câu 11: Ngôn ngữ thao tác dữ liệu quan hệ?</h3>
+<label class="opt"><input type="radio" name="q11" value="A"> A. Không toàn vẹn dữ liệu</label>
+<label class="opt"><input type="radio" name="q11" value="B"> B. Đơn giản nhưng không thuận tiện cho người sử dụng</label>
+<label class="opt"><input type="radio" name="q11" value="C"> C. Đơn giản và thuận tiện cho người sử dụng</label>
+<label class="opt"><input type="radio" name="q11" value="D"> D. Phức tạp, tổn thất thông tin</label>
+</div>
+
+<div class="q">
+<h3>Câu 12: Mục tiêu của cơ sở dữ liệu là?</h3>
+<label class="opt"><input type="radio" name="q12" value="A"> A. Không làm thay đổi chiến lược truy nhập cơ sở dữ liệu</label>
+<label class="opt"><input type="radio" name="q12" value="B"> B. Bảo đảm tính độc lập dữ liệu</label>
+<label class="opt"><input type="radio" name="q12" value="C"> C. Không làm thay đổi cấu trúc lưu trữ dữ liệu</label>
+<label class="opt"><input type="radio" name="q12" value="D"> D. Dữ liệu chỉ được biểu diễn, mô tả một cách duy nhất</label>
+</div>
+
+<div class="q">
+<h3>Câu 13: Tiêu chí nào sau đây thường được dùng để chọn khóa chính?</h3>
+<label class="opt"><input type="radio" name="q13" value="A"> A. Khóa có ít thuộc tính nhất</label>
+<label class="opt"><input type="radio" name="q13" value="B"> B. Khóa bất kì</label>
+<label class="opt"><input type="radio" name="q13" value="C"> C. Không chứa các thuộc tính thay đổi theo thời gian</label>
+<label class="opt"><input type="radio" name="q13" value="D"> D. Chỉ là khóa có một thuộc tính</label>
+</div>
+
+<div class="q">
+<h3>Câu 14: Hệ quản trị CSDL DBMS (DataBase Management System) là?</h3>
+<label class="opt"><input type="radio" name="q14" value="A"> A. Hệ thống phần mềm điều khiển các chiến lược truy nhập và tổ chức lưu trữ cơ sở dữ liệu</label>
+<label class="opt"><input type="radio" name="q14" value="B"> B. Tạo cấu trúc dữ liệu tương ứng với mô hình dữ liệu</label>
+<label class="opt"><input type="radio" name="q14" value="C"> C. Cập nhật, chèn thêm, loại bỏ hay sửa đổi dữ liệu mức tệp</label>
+<label class="opt"><input type="radio" name="q14" value="D"> D. Đảm bảo an toàn, bảo mật dữ liệu và tính toàn vẹn dữ liệu</label>
+</div>
+
+<div class="q">
+<h3>Câu 15: Khẳng định nào sau đây về CSDL quan hệ là đúng?</h3>
+<label class="opt"><input type="radio" name="q15" value="A"> A. Cơ sở dữ liệu được tạo ra từ hệ QTCSDL Access</label>
+<label class="opt"><input type="radio" name="q15" value="B"> B. Tập hợp các bảng dữ liệu</label>
+<label class="opt"><input type="radio" name="q15" value="C"> C. Cơ sở dữ liệu mà giữa các dữ liệu có quan hệ với nhau</label>
+<label class="opt"><input type="radio" name="q15" value="D"> D. Cơ sở dữ liệu được xây dựng trên mô hình dữ liệu quan hệ</label>
+</div>
+
+<div class="q">
+<h3>Câu 16: Đâu không phải là các bước xây dựng cơ sở dữ liệu?</h3>
+<label class="opt"><input type="radio" name="q16" value="A"> A. Thiết kế</label>
+<label class="opt"><input type="radio" name="q16" value="B"> B. Khảo sát</label>
+<label class="opt"><input type="radio" name="q16" value="C"> C. Chạy thử</label>
+<label class="opt"><input type="radio" name="q16" value="D"> D. Ký hợp đồng</label>
+</div>
+<div class="q">
+<h3>Câu 17: An toàn dữ liệu có thể hiểu là?</h3>
+<label class="opt"><input type="radio" name="q17" value="A"> A. Ngăn chặn các truy nhập trái phép, sai quy định từ trong ra hoặc từ ngoài vào ...</label>
+<label class="opt"><input type="radio" name="q17" value="B"> B. Tính nhất quán và toàn vẹn dữ liệu</label>
+<label class="opt"><input type="radio" name="q17" value="C"> C. Dễ dàng cho công việc bảo trì dữ liệu</label>
+<label class="opt"><input type="radio" name="q17" value="D"> D. Thống nhất các tiêu chuẩn, thủ tục và các biện pháp bảo vệ, an toàn dữ liệu</label>
+</div>
+
+<div class="q">
+<h3>Câu 18: Trong các phần mềm sau đây, phần mềm nào không phải là hệ quản trị CSDL quan hệ?</h3>
+<label class="opt"><input type="radio" name="q18" value="A"> A. Oracle</label>
+<label class="opt"><input type="radio" name="q18" value="B"> B. Microsoft Excel</label>
+<label class="opt"><input type="radio" name="q18" value="C"> C. Microsoft Access</label>
+<label class="opt"><input type="radio" name="q18" value="D"> D. Microsoft SQL server</label>
+</div>
+
+<div class="q">
+<h3>Câu 19: Thế nào là cơ sở dữ liệu quan hệ?</h3>
+<label class="opt"><input type="radio" name="q19" value="A"> A. Cơ sở dữ liệu được xây dựng dựa trên mô hình dữ liệu quan hệ</label>
+<label class="opt"><input type="radio" name="q19" value="B"> B. Cơ sở dữ liệu được xây dựng dựa trên mô hình dữ liệu quan hệ và khai thác CSDL quan hệ</label>
+<label class="opt"><input type="radio" name="q19" value="C"> C. Cơ sở dữ liệu dùng để tạo lập, cập nhật và khai thác CSDL quan hệ dựa trên mô hình dữ liệu quan hệ</label>
+<label class="opt"><input type="radio" name="q19" value="D"> D. Cơ sở dữ liệu dùng để tạo lập, cập nhật và khai thác CSDL quan hệ</label>
+</div>
+
+<div class="q">
+<h3>Câu 20: Ánh xạ quan niệm-ngoài?</h3>
+<label class="opt"><input type="radio" name="q20" value="A"> A. Quan hệ một-một giữa mô hình ngoài và mô hình dữ liệu</label>
+<label class="opt"><input type="radio" name="q20" value="B"> B. Quan hệ giữa mô hình ngoài và mô hình ngoài</label>
+<label class="opt"><input type="radio" name="q20" value="C"> C. Quan hệ giữa mô hình ngoài và mô hình trong</label>
+<label class="opt"><input type="radio" name="q20" value="D"> D. Quan hệ giữa mô hình trong và mô hình trong</label>
+</div>
+
+<div class="q">
+<h3>Câu 21: Có thể chèn thêm thông tin một loại cấp khi chưa được lập đặt?</h3>
+<label class="opt"><input type="radio" name="q21" value="A"> A. Không thể chèn được vì dị thường thông tin</label>
+<label class="opt"><input type="radio" name="q21" value="B"> B. Có thể chèn được</label>
+<label class="opt"><input type="radio" name="q21" value="C"> C. Không thể chèn được vì mâu thuẫn thông tin</label>
+<label class="opt"><input type="radio" name="q21" value="D"> D. Không thể chèn được vì giá trị khóa không xác định</label>
+</div>
+
+<div class="q">
+<h3>Câu 22: Ràng buộc giải tích?</h3>
+<label class="opt"><input type="radio" name="q22" value="A"> A. Mô tả tính chất của các thuộc tính khi tạo lập CSDL</label>
+<label class="opt"><input type="radio" name="q22" value="B"> B. Mối quan hệ giữa các thuộc tính được biểu diễn bằng các biểu thức toán học</label>
+<label class="opt"><input type="radio" name="q22" value="C"> C. Quy tắc biểu diễn cấu trúc dữ liệu</label>
+<label class="opt"><input type="radio" name="q22" value="D"> D. Các phép toán đại số quan hệ</label>
+</div>
+
+<div class="q">
+<h3>Câu 23: Nếu A => B và A => C thì suy ra?</h3>
+<label class="opt"><input type="radio" name="q23" value="A"> A. AB => BC</label>
+<label class="opt"><input type="radio" name="q23" value="B"> B. A => AB</label>
+<label class="opt"><input type="radio" name="q23" value="C"> C. AA => C</label>
+<label class="opt"><input type="radio" name="q23" value="D"> D. A => BC</label>
+</div>
+
+<div class="q">
+<h3>Câu 24: Hãy chọn phương án đúng. Hai bảng trong một CSDL quan hệ liên kết với nhau thông qua:</h3>
+<label class="opt"><input type="radio" name="q24" value="A"> A. Tên trường</label>
+<label class="opt"><input type="radio" name="q24" value="B"> B. Thuộc tính của các trường được chọn (không nhất thiết phải là khóa)</label>
+<label class="opt"><input type="radio" name="q24" value="C"> C. Địa chỉ của các bảng</label>
+<label class="opt"><input type="radio" name="q24" value="D"> D. Thuộc tính khóa</label>
+</div>
+
+<div class="q">
+<h3>Câu 25: Ràng buộc logic?</h3>
+<label class="opt"><input type="radio" name="q25" value="A"> A. Mối quan hệ giữa các thuộc tính được biểu diễn bằng các phụ thuộc hàm</label>
+<label class="opt"><input type="radio" name="q25" value="B"> B. Các phép toán quan hệ</label>
+<label class="opt"><input type="radio" name="q25" value="C"> C. Mối quan hệ giữa các thuộc tính được biểu diễn bằng các biểu thức toán học</label>
+<label class="opt"><input type="radio" name="q25" value="D"> D. Các phép so sánh</label>
+</div>
+<div class="q">
+<h3>Câu 25: Ràng buộc logic?</h3>
+<label class="opt"><input type="radio" name="q25" value="A"> A. Mối quan hệ giữa các thuộc tính được biểu diễn bằng các phụ thuộc hàm</label>
+<label class="opt"><input type="radio" name="q25" value="B"> B. Các phép toán quan hệ</label>
+<label class="opt"><input type="radio" name="q25" value="C"> C. Mối quan hệ giữa các thuộc tính được biểu diễn bằng các biểu thức toán học</label>
+<label class="opt"><input type="radio" name="q25" value="D"> D. Các phép so sánh</label>
+</div>
+
+<div class="q">
+<h3>Câu 26: Dạng cấp quyền truy xuất trong SQL là?</h3>
+<label class="opt"><input type="radio" name="q26" value="A"> A. GRANT TO ..</label>
+<label class="opt"><input type="radio" name="q26" value="B"> B. GRANT ON TO ..</label>
+<label class="opt"><input type="radio" name="q26" value="C"> C. GRANT GO TO ..</label>
+<label class="opt"><input type="radio" name="q26" value="D"> D. GRANT READ ON ..</label>
+</div>
+
+<div class="q">
+<h3>Câu 27: Hãy chọn phương án trả lời đúng cho câu hỏi : "Tại sao phải khai báo kích thước cho mỗi trường?"</h3>
+<label class="opt"><input type="radio" name="q27" value="A"> A. Để hệ thống dự trữ vùng nhớ phục vụ ghi dữ liệu</label>
+<label class="opt"><input type="radio" name="q27" value="B"> B. Tất cả đều đúng</label>
+<label class="opt"><input type="radio" name="q27" value="C"> C. Để giúp hệ thống kiểm tra tính đúng đắn khi nhập dữ liệu</label>
+<label class="opt"><input type="radio" name="q27" value="D"> D. Để có thể tính kích thước của bản ghi (bộ dữ liệu) và xác định vị trí các trường trong bản ghi</label>
+</div>
+
+<div class="q">
+<h3>Câu 28: Khi thao tác bằng ngôn ngữ thao tác dữ liệu trên CSDL phân cấp?</h3>
+<label class="opt"><input type="radio" name="q28" value="A"> A. Đảm bảo tính độc lập của dữ liệu</label>
+<label class="opt"><input type="radio" name="q28" value="B"> B. Đảm bảo tính ổn định</label>
+<label class="opt"><input type="radio" name="q28" value="C"> C. Đảm bảo tính toàn vẹn của dữ liệu</label>
+<label class="opt"><input type="radio" name="q28" value="D"> D. Có nhiều khả năng xảy ra dị thường thông tin</label>
+</div>
+
+<div class="q">
+<h3>Câu 29: Câu nào trong các câu dưới đây sai khi nói về hệ CSDL trung tâm?</h3>
+<label class="opt"><input type="radio" name="q29" value="A"> A. Là hệ CSDL được cài đặt trên máy tính trung tâm cho phép nhiều người sử dụng cùng một lúc</label>
+<label class="opt"><input type="radio" name="q29" value="B"> B. Các hệ CSDL trung tâm thường rất lớn và có nhiều người dùng</label>
+<label class="opt"><input type="radio" name="q29" value="C"> C. Máy tính trung tâm này chỉ là một máy tính duy nhất</label>
+<label class="opt"><input type="radio" name="q29" value="D"> D. Nhiều người dùng từ xa có thể truy cập vào CSDL này thông qua thiết bị đầu cuối và các phương tiện truyền thông</label>
+</div>
+
+<div class="q">
+<h3>Câu 30: Câu nào trong các câu dưới đây sai khi nói về hệ CSDL khách-chủ?</h3>
+<label class="opt"><input type="radio" name="q30" value="A"> A. Hai thành phần yêu cầu tài nguyên và thành phần cấp tài nguyên phải cài đặt trên cùng một máy tính</label>
+<label class="opt"><input type="radio" name="q30" value="B"> B. Thành phần yêu cầu tài nguyên có thể cài đặt tại nhiều máy khác (máy khách) trên mạng</label>
+<label class="opt"><input type="radio" name="q30" value="C"> C. Thành phần cấp tài nguyên thường được cài đặt tại một máy chủ trên mạng (cục bộ)</label>
+<label class="opt"><input type="radio" name="q30" value="D"> D. Trong kiến trúc khách-chủ, các thành phần (của hệ QTCSDL) tương tác với nhau tạo nên hệ thống gồm thành phần yêu cầu tài nguyên và thành phần cấp tài nguyên</label>
+</div>
+
+<div class="q">
+<h3>Câu 31: Trong mô hình cơ sở dữ liệu quan hệ?</h3>
+<label class="opt"><input type="radio" name="q31" value="A"> A. Thứ tự của các cột là quan trọng</label>
+<label class="opt"><input type="radio" name="q31" value="B"> B. Thứ tự của các cột là không quan trọng</label>
+<label class="opt"><input type="radio" name="q31" value="C"> C. Thứ tự của các hàng là quan trọng</label>
+<label class="opt"><input type="radio" name="q31" value="D"> D. Thứ tự của các hàng là không quan trọng</label>
+</div>
+<div class="q">
+<h3>Câu 32: Các bước chính để tạo CSDL:</h3>
+<label class="opt"><input type="radio" name="q32" value="A"> A. Tạo bảng; chọn khóa chính cho bảng; đặt tên bảng và lưu cấu trúc bảng</label>
+<label class="opt"><input type="radio" name="q32" value="B"> B. Tạo bảng; chọn khóa chính cho bảng; lưu cấu trúc bảng; tạo liên kết bảng; cập nhật và khai thác CSDL</label>
+<label class="opt"><input type="radio" name="q32" value="C"> C. Tạo bảng; chọn khóa chính cho bảng; đặt tên bảng và lưu cấu trúc bảng; tạo liên kết bảng</label>
+<label class="opt"><input type="radio" name="q32" value="D"> D. Tạo bảng; chọn khóa chính cho bảng; đặt tên bảng; tạo liên kết bảng</label>
+</div>
+
+<div class="q">
+<h3>Câu 33: Thực thể là?</h3>
+<label class="opt"><input type="radio" name="q33" value="A"> A. Các đối tượng dữ liệu</label>
+<label class="opt"><input type="radio" name="q33" value="B"> B. Các quan hệ</label>
+<label class="opt"><input type="radio" name="q33" value="C"> C. Các mối liên kết giữa các đối tượng</label>
+<label class="opt"><input type="radio" name="q33" value="D"> D. Các đối tượng và mối liên kết giữa các đối tượng</label>
+</div>
+
+<div class="q">
+<h3>Câu 34: Kết quả của các phép thao tác dữ liệu là?</h3>
+<label class="opt"><input type="radio" name="q34" value="A"> A. Tệp dữ liệu</label>
+<label class="opt"><input type="radio" name="q34" value="B"> B. Chuỗi dữ liệu</label>
+<label class="opt"><input type="radio" name="q34" value="C"> C. Quan hệ</label>
+<label class="opt"><input type="radio" name="q34" value="D"> D. Cơ sở dữ liệu</label>
+</div>
+
+<div class="q">
+<h3>Câu 35: Phép chọn được thực hiện sau mệnh đề nào trong SELECT - FROM - WHERE?</h3>
+<label class="opt"><input type="radio" name="q35" value="A"> A. SELECT</label>
+<label class="opt"><input type="radio" name="q35" value="B"> B. WHERE</label>
+<label class="opt"><input type="radio" name="q35" value="C"> C. FROM</label>
+<label class="opt"><input type="radio" name="q35" value="D"> D. GROUP BY HAVING</label>
+</div>
+
+<div class="q">
+<h3>Câu 36: Mục tiêu của cơ sở dữ liệu là?</h3>
+<label class="opt"><input type="radio" name="q36" value="A"> A. Tính phụ thuộc dữ liệu</label>
+<label class="opt"><input type="radio" name="q36" value="B"> B. Tính toàn vẹn của dữ liệu</label>
+<label class="opt"><input type="radio" name="q36" value="C"> C. Tính độc lập của dữ liệu</label>
+<label class="opt"><input type="radio" name="q36" value="D"> D. Phản ánh trung thực thế giới hiện thực dữ liệu</label>
+</div>
+
+<div class="q">
+<h3>Câu 37: Mục tiêu của chuẩn hóa dữ liệu là?</h3>
+<label class="opt"><input type="radio" name="q37" value="A"> A. Đảm bảo tính bảo mật dữ liệu</label>
+<label class="opt"><input type="radio" name="q37" value="B"> B. Triệt tiêu mức cao nhất khả năng xuất hiện các dị thường thông tin</label>
+<label class="opt"><input type="radio" name="q37" value="C"> C. Đảm bảo tính nhất quán dữ liệu</label>
+<label class="opt"><input type="radio" name="q37" value="D"> D. Đảm bảo cho việc lưu trữ dữ liệu</label>
+</div>
+
+<div class="q">
+<h3>Câu 38: Ngôn ngữ thao tác dữ liệu là?</h3>
+<label class="opt"><input type="radio" name="q38" value="A"> A. Một tập các ký hiệu biểu diễn dữ liệu</label>
+<label class="opt"><input type="radio" name="q38" value="B"> B. Một tập các phép toán dùng để cập nhật, bổ sung trên các hệ cơ sở dữ liệu</label>
+<label class="opt"><input type="radio" name="q38" value="C"> C. Một tập các quy tắc biểu diễn dữ liệu</label>
+<label class="opt"><input type="radio" name="q38" value="D"> D. Một tập các phép toán dùng để thao tác trên các hệ cơ sở dữ liệu</label>
+</div>
+
+<div class="q">
+<h3>Câu 39: Dị thường thông tin có thể?</h3>
+<label class="opt"><input type="radio" name="q39" value="A"> A. Phản ánh đúng hiện thực khách quan của dữ liệu</label>
+<label class="opt"><input type="radio" name="q39" value="B"> B. Không xuất hiện mâu thuẫn thông tin</label>
+<label class="opt"><input type="radio" name="q39" value="C"> C. Thừa thiếu thông tin trong lưu trữ</label>
+<label class="opt"><input type="radio" name="q39" value="D"> D. Dữ liệu nhất quán và toàn vẹn</label>
+</div>
+
+<div class="q">
+<h3>Câu 40: Ưu điểm của cơ sở dữ liệu là?</h3>
+<label class="opt"><input type="radio" name="q40" value="A"> A. Giảm dư thừa, nhất quán và toàn vẹn của dữ liệu</label>
+<label class="opt"><input type="radio" name="q40" value="B"> B. Các thuộc tính được mô tả trong nhiều tệp dữ liệu khác nhau</label>
+<label class="opt"><input type="radio" name="q40" value="C"> C. Khả năng xuất hiện mâu thuẫn và không nhất quán dữ liệu</label>
+<label class="opt"><input type="radio" name="q40" value="D"> D. Xuất hiện dị thường thông tin</label>
+</div>
+<div class="q">
+<h3>Câu 41: Câu nào sai trong các câu dưới đây?</h3>
+<label class="opt"><input type="radio" name="q41" value="A"> A. Mỗi bảng có ít nhất một khóa</label>
+<label class="opt"><input type="radio" name="q41" value="B"> B. Việc xác định khóa phụ thuộc vào quan hệ logic của các dữ liệu chứ không phụ thuộc vào giá trị các dữ liệu</label>
+<label class="opt"><input type="radio" name="q41" value="C"> C. Trong một bảng có thể có nhiều khóa chính</label>
+<label class="opt"><input type="radio" name="q41" value="D"> D. Nên chọn khóa chính là khóa có ít thuộc tính nhất</label>
+</div>
+
+<div class="q">
+<h3>Câu 42: Người sử dụng có thể truy nhập?</h3>
+<label class="opt"><input type="radio" name="q42" value="A"> A. Toàn bộ cơ sở dữ liệu</label>
+<label class="opt"><input type="radio" name="q42" value="B"> B. Hạn chế</label>
+<label class="opt"><input type="radio" name="q42" value="C"> C. Một phần cơ sở dữ liệu</label>
+<label class="opt"><input type="radio" name="q42" value="D"> D. Phụ thuộc vào quyền truy nhập</label>
+</div>
+
+<div class="q">
+<h3>Câu 43: Mô hình CSDL phân cấp là mô hình?</h3>
+<label class="opt"><input type="radio" name="q43" value="A"> A. Dữ liệu được biểu diễn bằng mối quan hệ thực thể</label>
+<label class="opt"><input type="radio" name="q43" value="B"> B. Dữ liệu được biểu diễn bằng con trỏ</label>
+<label class="opt"><input type="radio" name="q43" value="C"> C. Dữ liệu được biểu diễn bằng bảng</label>
+<label class="opt"><input type="radio" name="q43" value="D"> D. Dữ liệu được biểu diễn bằng cấu trúc cây</label>
+</div>
+
+<div class="q">
+<h3>Câu 44: Quan hệ gồm các thuộc tính mã số, họ tên và địa chỉ ở dạng chuẩn nào?</h3>
+<label class="opt"><input type="radio" name="q44" value="A"> A. Dạng chuẩn 2NF, không là 3NF</label>
+<label class="opt"><input type="radio" name="q44" value="B"> B. Dạng chuẩn 2NF</label>
+<label class="opt"><input type="radio" name="q44" value="C"> C. Dạng chuẩn 3NF</label>
+<label class="opt"><input type="radio" name="q44" value="D"> D. Dạng chuẩn 1NF, không là 2NF</label>
+</div>
+
+<div class="q">
+<h3>Câu 45: Khi thao tác bằng ngôn ngữ thao tác dữ liệu trên CSDL phân cấp?</h3>
+<label class="opt"><input type="radio" name="q45" value="A"> A. Đảm bảo tính ổn định</label>
+<label class="opt"><input type="radio" name="q45" value="B"> B. Đảm bảo tính độc lập của dữ liệu</label>
+<label class="opt"><input type="radio" name="q45" value="C"> C. Đảm bảo tính toàn vẹn của dữ liệu</label>
+<label class="opt"><input type="radio" name="q45" value="D"> D. Có nhiều khả năng xảy ra dị thường thông tin</label>
+</div>
+
+<div class="q">
+<h3>Câu 46: Trong CSDL mạng, khi thêm các bản ghi mới thì?</h3>
+<label class="opt"><input type="radio" name="q46" value="A"> A. Phải đảm bảo được tính nhất quán và tính toàn vẹn của dữ liệu</label>
+<label class="opt"><input type="radio" name="q46" value="B"> B. Dư thừa thông tin</label>
+<label class="opt"><input type="radio" name="q46" value="C"> C. Không đảm bảo tính nhất quán và toàn vẹn của dữ liệu</label>
+<label class="opt"><input type="radio" name="q46" value="D"> D. Mâu thuẫn thông tin</label>
+</div>
+
+<div class="q">
+<h3>Câu 47: Cần thiết phải chuẩn hóa dữ liệu vì?</h3>
+<label class="opt"><input type="radio" name="q47" value="A"> A. Khi thực hiện các phép lưu trữ trên các quan hệ chưa được chuẩn hóa thường xuất hiện các dị thường thông tin</label>
+<label class="opt"><input type="radio" name="q47" value="B"> B. Khi thực hiện các phép phân tách - kết nối tự nhiên các quan hệ</label>
+<label class="opt"><input type="radio" name="q47" value="C"> C. Khi thực hiện các phép tìm kiếm, xuất hiện các dị thường thông tin</label>
+<label class="opt"><input type="radio" name="q47" value="D"> D. Giá trị khóa nhận giá trị null hay giá trị không xác định</label>
+</div>
+
+<div class="q">
+<h3>Câu 48: SQL là tên viết tắt của:</h3>
+<label class="opt"><input type="radio" name="q48" value="A"> A. Structure Query Language</label>
+<label class="opt"><input type="radio" name="q48" value="B"> B. Structure Question Language</label>
+<label class="opt"><input type="radio" name="q48" value="C"> C. Structure Query Locator</label>
+<label class="opt"><input type="radio" name="q48" value="D"> D. Query Structure Language</label>
+</div>
+
+<div class="q">
+<h3>Câu 49: Hãy cho biết ý kiến nào là đúng. Với một bảng dữ liệu, hệ QTCSDL cho phép:</h3>
+<label class="opt"><input type="radio" name="q49" value="A"> A. Xem một số trường của mỗi bản ghi</label>
+<label class="opt"><input type="radio" name="q49" value="B"> B. Xem nội dung các bản ghi</label>
+<label class="opt"><input type="radio" name="q49" value="C"> C. Tất cả đều đúng</label>
+<label class="opt"><input type="radio" name="q49" value="D"> D. Xem mối liên kết giữa bảng đó với các bảng khác</label>
+</div>
+
+<div class="q">
+<h3>Câu 50: Trong CSDL mạng, khi thực hiện các phép tìm kiếm?</h3>
+<label class="opt"><input type="radio" name="q50" value="A"> A. Không phức tạp</label>
+<label class="opt"><input type="radio" name="q50" value="B"> B. CSDL càng lớn thì tìm kiếm càng phức tạp</label>
+<label class="opt"><input type="radio" name="q50" value="C"> C. Câu hỏi và kết quả các câu hỏi tìm kiếm thường đối xứng với nhau</label>
+<label class="opt"><input type="radio" name="q50" value="D"> D. Câu hỏi và kết quả các câu hỏi tìm kiếm không đối xứng với nhau</label>
+</div>
+<button class="btn" type="button" onclick="check()">NỘP BÀI</button>
+
+<div id="kq"></div>
+</form>
+
+</div>
+
+<script>
+
+const answers={
+
+q1:"B",
+q2:"D",
+q3:"B",
+q4:"A",
+q5:"B",
+q6:"D",
+q7:"B",
+q8:"C",
+q9:"D",
+q10:"A",
+
+q11:"C",
+q12:"B",
+q13:"A",
+q14:"A",
+q15:"D",
+q16:"D",
+q17:"A",
+q18:"B",
+q19:"C",
+q20:"A",
+
+q21:"B",
+q22:"B",
+q23:"D",
+q24:"B",
+q25:"A",
+q26:"B",
+q27:"B",
+q28:"D",
+q29:"C",
+q30:"A",
+
+q31:"B",
+q32:"C",
+q33:"A",
+q34:"C",
+q35:"A",
+q36:"C",
+q37:"B",
+q38:"D",
+q39:"C",
+q40:"A",
+
+q41:"B",
+q42:"D",
+q43:"D",
+q44:"C",
+q45:"D",
+q46:"A",
+q47:"A",
+q48:"A",
+q49:"C",
+q50:"C"
+
+};
+
+let time = 600;
+
+let timer = setInterval(()=>{
+
+let m = Math.floor(time / 60);
+
+let s = time % 60;
+
+document.getElementById("timer").innerHTML =
+"⏰ " + m + ":" + (s < 10 ? "0"+s : s);
+
+time--;
+
+if(time < 0){
+
+clearInterval(timer);
+
+document.getElementById("timeup").style.display = "flex";
+
+document.body.style.overflow = "hidden";
+
+}
+
+},1000);
+
+function check(){
+
+clearInterval(timer);
+
+let s = 0;
+
+document.querySelectorAll(".opt").forEach(e=>{
+
+e.classList.remove("correct");
+e.classList.remove("wrong");
+
+});
+
+for(let k in answers){
+
+let c = document.querySelector(`input[name="${k}"]:checked`);
+
+if(c){
+
+let parent = c.parentElement;
+
+if(c.value === answers[k]){
+
+parent.classList.add("correct");
+
+s++;
+
+}else{
+
+parent.classList.add("wrong");
+
+}
+
+}
+
+}
+
+let html = "";
+
+let rank = "";
+
+if(s == 50){
+
+rank = "👑 GOD";
+
+html = `
+<div class="popup full">
+<h1>💖 PERFECT 💖</h1>
+<p>50/50 Câu</p>
+<div class="heart">💗 💖 💕 💘 💝</div>
+<div class="rank">${rank}</div>
+</div>
+`;
+
+}else if(s >= 45){
+
+rank = "🔥 MASTER";
+
+html = `
+<div class="popup pass">
+<h1>🎉 XUẤT SẮC 🎉</h1>
+<p>Bạn đúng ${s}/50 câu</p>
+<div class="rank">${rank}</div>
+</div>
+`;
+
+}else if(s >= 35){
+
+rank = "😎 PRO";
+
+html = `
+<div class="popup pass">
+<h1>✅ ĐẠT ✅</h1>
+<p>Bạn đúng ${s}/50 câu</p>
+<div class="rank">${rank}</div>
+</div>
+`;
+
+}else{
+
+rank = "😭 GÀ";
+
+html = `
+<div class="popup fail">
+<h1>❌ TRƯỢT ❌</h1>
+<p>Bạn đúng ${s}/50 câu</p>
+<div class="rank">${rank}</div>
+</div>
+`;
+
+}
+
+document.getElementById("kq").innerHTML = html;
+
+}
+
+function shuffle(array){
+
+for(let i = array.length - 1; i > 0; i--){
+
+const j = Math.floor(Math.random() * (i + 1));
+
+[array[i], array[j]] = [array[j], array[i]];
+
+}
+
+return array;
+
+}
+
+window.onload = function(){
+
+const form = document.querySelector("form");
+
+const questions = Array.from(document.querySelectorAll(".q"));
+
+shuffle(questions);
+
+questions.forEach((q,index)=>{
+
+const options = Array.from(q.querySelectorAll(".opt"));
+
+shuffle(options);
+
+options.forEach(o=>q.appendChild(o));
+
+const title = q.querySelector("h3");
+
+let text = title.innerHTML;
+
+text = text.replace(/Câu\s+\d+/,"Câu " + (index + 1));
+
+title.innerHTML = text;
+
+form.insertBefore(q, document.querySelector(".btn"));
+
+});
+
+};
+
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
